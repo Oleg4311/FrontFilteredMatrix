@@ -27,10 +27,10 @@ npm run build
 - Сервера и сохранения данных нет.
 - Create React App больше не развивается, зависимости не обновлялись.
 
-## Доработки (2026, с помощью Claude Code)
+## Доработки (2026)
 
 Шаблонный тест, который не проходил, заменён тестами фильтра; удалён неиспользуемый логотип, добавлены CI и это описание. Состояние до доработок отмечено тегом `original`.
 
 ## English
 
-A tiny 2023 learning project: a 13 × 13 matrix of random integers coloured by sign, with buttons to filter positive or negative values (React, CSS Modules). Run `npm ci && npm start`. In 2026, with Claude Code, the failing template test was replaced with filter tests and CI was added.
+A tiny 2023 learning project: a 13 × 13 matrix of random integers coloured by sign, with buttons to filter positive or negative values (React, CSS Modules). Run `npm ci && npm start`. In 2026, the failing template test was replaced with filter tests and CI was added.
