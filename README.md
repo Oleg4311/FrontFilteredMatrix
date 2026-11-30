@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# Матрица чисел с фильтром
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Маленький учебный проект на React, 14 марта 2023 (по дате коммита). Автор: Олег ([Oleg4311](https://github.com/Oleg4311)), full-stack разработчик.
 
-## Available Scripts
+## Что делает
 
-In the project directory, you can run:
+Показывает матрицу 13 × 13 из случайных целых чисел. Цвет ячейки зависит от знака: зелёный для положительных, красный для отрицательных, тёмный для нуля. Кнопки «Filter > 0», «Filter < 0» и «All» скрывают или показывают числа, сохраняя их позиции.
 
-### `npm start`
+## Стек
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+React 18 (хуки), CSS Modules, Create React App; тесты: Jest и React Testing Library.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Запуск
 
-### `npm test`
+Нужен Node.js 18 или новее.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm ci
+npm start                          # http://localhost:3000
+npm test -- --watchAll=false
+npm run build
+```
 
-### `npm run build`
+## Ограничения
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Числа генерируются заново при каждой загрузке страницы; диапазон и размер матрицы заданы в коде.
+- Сервера и сохранения данных нет.
+- Create React App больше не развивается, зависимости не обновлялись.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Доработки (2026)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Шаблонный тест, который не проходил, заменён тестами фильтра; удалён неиспользуемый логотип, добавлены CI и это описание. Состояние до доработок отмечено тегом `original`.
 
-### `npm run eject`
+## English
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+A tiny 2023 learning project: a 13 × 13 matrix of random integers coloured by sign, with buttons to filter positive or negative values (React, CSS Modules). Run `npm ci && npm start`. In 2026, the failing template test was replaced with filter tests and CI was added.
