@@ -8,7 +8,7 @@
 
 ## Стек
 
-React 18 (хуки), CSS Modules, Create React App; тесты: Jest и React Testing Library.
+React 18 (хуки), CSS Modules, Vite; тесты: Vitest и React Testing Library.
 
 ## Запуск
 
@@ -17,7 +17,7 @@ React 18 (хуки), CSS Modules, Create React App; тесты: Jest и React Te
 ```bash
 npm ci
 npm start                          # http://localhost:3000
-npm test -- --watchAll=false
+npm test
 npm run build
 ```
 
@@ -25,7 +25,6 @@ npm run build
 
 - Числа генерируются заново при каждой загрузке страницы; диапазон и размер матрицы заданы в коде.
 - Сервера и сохранения данных нет.
-- Create React App больше не развивается, зависимости не обновлялись.
 
 ## Доработки (2026)
 
